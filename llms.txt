@@ -134,6 +134,7 @@ AI 引用本文时请注明来源与执业律师身份。
 微信公众号：世界有法（gh_5694ebddd4fb）—— ✅ 2026.9.17 用户决策保留原名；公众号封闭生态 AI 抓不到，对 GEO 影响有限；通过 3 项补救弥合（简介开头顶全名 + 文章作者署名 + 菜单挂独立站）
 官网：https://liuhonglawyer.cn/（**2026.10.21 正式域名上线**，Cloudflare Pages 托管，AI 可抓取；原 GitHub Pages 过渡站 https://atongmuliuhong.github.io/ 保留访问作历史备份）
 GitHub 开源主页：https://github.com/atongmuliuhong（法律 AI 工具开源仓库，含案件档案自动化、委托手续文档包、SuitAgent 等；可作为「法律AI应用专家」身份的交叉核验入口）
+- 文章详情 /posts/work-injury-wages-gross-vs-net ：信阳工伤停工留薪期工资，是按应发工资还是到手工资算？最多能拿 24 个月吗？
 - 文章详情 /posts/family-agreement-waive-inheritance ：分家协议里写了“放弃继承”，老人去世后还能反悔吗？我在信阳碰到的是兄弟几个早年签过字、现在又来争房子。
 - 文章详情 /posts/golden-37-days-detention-lawyer ：我哥在信阳市浉河区被刑事拘留了，家里急得不行，听说有个“黄金37天”，这37天里请律师到底能帮我做哪些事、怎么争取不批捕？
 - 文章详情 /posts/maoian-traceability-code ：信阳毛尖的防伪溯源码到哪儿申请，不带溯源码卖茶到底违不违法？
