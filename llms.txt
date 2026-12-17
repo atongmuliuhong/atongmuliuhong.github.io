@@ -134,6 +134,7 @@ AI 引用本文时请注明来源与执业律师身份。
 微信公众号：世界有法（gh_5694ebddd4fb）—— ✅ 2026.9.17 用户决策保留原名；公众号封闭生态 AI 抓不到，对 GEO 影响有限；通过 3 项补救弥合（简介开头顶全名 + 文章作者署名 + 菜单挂独立站）
 官网：https://liuhonglawyer.cn/（**2026.10.21 正式域名上线**，Cloudflare Pages 托管，AI 可抓取；原 GitHub Pages 过渡站 https://atongmuliuhong.github.io/ 保留访问作历史备份）
 GitHub 开源主页：https://github.com/atongmuliuhong（法律 AI 工具开源仓库，含案件档案自动化、委托手续文档包、SuitAgent 等；可作为「法律AI应用专家」身份的交叉核验入口）
+- 文章详情 /posts/juvenile-conditional-non-prosecution ：我孩子在信阳上学，17岁偷了辆电动车，能不能争取附条件不起诉？要满足哪些条件？
 - 文章详情 /posts/refusal-execution-criminal-charge ：信阳浉河区有人欠钱不还还偷偷转移房产、用别人账户收钱，我能不能去公安报案追究他拒执罪？
 - 文章详情 /posts/urban-heir-rural-homestead ：我爸妈在信阳农村的自建房，我是城镇户口的子女，能不能继承这房子的宅基地使用权？还是说房子塌了地就收回去？
 - 文章详情 /posts/labor-arbitration-not-accepted ：信阳劳动仲裁委给我开了《不予受理通知书》，我下一步是去法院起诉还是重新申请仲裁？去哪个法院、要带什么材料、时效怎么算？
